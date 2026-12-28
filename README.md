@@ -1,5 +1,4 @@
-# My-Introduction
-First year Btech CSE (AI/ML)
+
 # Hi, I'm Kritika Ranjan 👋
 
 First-year **B.Tech in Computer Science & Engineering (AI & ML)** student building strong fundamentals through hands-on practice, coursework, and structured learning logs.
