@@ -1,20 +1,33 @@
+<div align="center">
+
+<!-- Apni banner image ka path yahan daalna -->
+<img src="./assets/banner.png" alt="Kritika Ranjan Banner" width="100%" />
+
 # Hi, I'm Kritika Ranjan 👋
 
-First-year **B.Tech in Computer Science & Engineering (AI & ML)** student building strong fundamentals through hands-on practice, coursework, and structured learning logs.
+**B.Tech CSE (AI & ML) First-Year Student · Backend & AI/ML Learner**
+
+
+</div>
+
+---
 
 ## Current Focus
-- **Academic Track:** B.Tech CSE (AI & ML) — core CS foundations and applied AI/ML
-- **Learning Internship:** Learning Intern at **Englishlearner** (focused on practical AI & tech exposure rather than a commercial role)
-- **Languages & Tools:** Basics of **C** and **Python**, VS Code, and self-study notes
+* **Academics:** B.Tech in Computer Science & Engineering (AI & ML), ID `26BTCSEAM027` — core CS foundations and applied AI/ML.
+* **Internship:** First-year learning intern at **Englishlearner**, building practical backend, Git/GitHub, and AI/ML workflow habits.
+* **Core Stack:** `C` · `Python` · `Git & GitHub` · `VS Code` · `Kaggle` · `Google Cloud Docs`
 
 ## What You'll Find Here
-- Introductory notes and learning milestones from my first year
-- Early experiments as I move from basics into datasets, ML workflows, and AI agents
-- Honest documentation of what I'm actively building and revising
+* Structured learning logs and notes from first-year coursework.
+* Beginner ML experiments, dataset work, and backend practice branches/PRs.
+* Honest documentation of what I'm actively building and revising.
+*
 
 
  🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/ kritika-ranjan-1779sub) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@Kritika Ranjan) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kritika0179.stv@gmail.com) 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kritika-ranjan-1779sub)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kritika-iv)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
 
 💻 Tech Stack:
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
