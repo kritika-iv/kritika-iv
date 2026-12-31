@@ -1,5 +1,5 @@
 <div align="center">
-
+<img src="./GitHub%20profile%20banner.png" alt="Kritika Ranjan Banner" width="100%" />
 # Hi, I'm Kritika Ranjan 👋
 
 **B.Tech CSE (AI & ML) First-Year Student · Backend & AI/ML Learner**
@@ -10,7 +10,7 @@
 ---
 
 ## Current Focus
-* **Academics:** B.Tech in Computer Science & Engineering (AI & ML), ID `26BTCSEAM027` — core CS foundations and applied AI/ML.
+* **Academics:** B.Tech in Computer Science & Engineering (AI & ML) — core CS foundations and applied AI/ML.
 * **Internship:** First-year learning intern at **Englishlearner**, building practical backend, Git/GitHub, and AI/ML workflow habits.
 * **Core Stack:** `C` · `Python` · `Git & GitHub` · `VS Code` ·
 
@@ -18,7 +18,7 @@
 * Structured learning logs and notes from first-year coursework.
 * Beginner ML experiments, dataset work, and backend practice branches/PRs.
 * Honest documentation of what I'm actively building and revising.
-*
+
 
 
  🌐 Socials:
