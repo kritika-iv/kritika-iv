@@ -1,8 +1,5 @@
 <div align="center">
 
-<!-- Apni banner image ka path yahan daalna -->
-<img src="./assets/banner.png" alt="Kritika Ranjan Banner" width="100%" />
-
 # Hi, I'm Kritika Ranjan 👋
 
 **B.Tech CSE (AI & ML) First-Year Student · Backend & AI/ML Learner**
