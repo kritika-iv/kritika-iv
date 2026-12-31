@@ -15,7 +15,7 @@
 ## Current Focus
 * **Academics:** B.Tech in Computer Science & Engineering (AI & ML), ID `26BTCSEAM027` — core CS foundations and applied AI/ML.
 * **Internship:** First-year learning intern at **Englishlearner**, building practical backend, Git/GitHub, and AI/ML workflow habits.
-* **Core Stack:** `C` · `Python` · `Git & GitHub` · `VS Code` · `Kaggle` · `Google Cloud Docs`
+* **Core Stack:** `C` · `Python` · `Git & GitHub` · `VS Code` ·
 
 ## What You'll Find Here
 * Structured learning logs and notes from first-year coursework.
